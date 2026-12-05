@@ -1,0 +1,280 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 3,
+  "color": "#8fd9ff",
+  "lesson": "stairs",
+  "lesson_from": 136,
+  "lesson_to": 172
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 140.0
+  },
+  {
+   "lane": 1,
+   "beat": 141.0
+  },
+  {
+   "lane": 2,
+   "beat": 142.0
+  },
+  {
+   "lane": 3,
+   "beat": 143.0
+  },
+  {
+   "lane": 3,
+   "beat": 144.0
+  },
+  {
+   "lane": 2,
+   "beat": 145.0
+  },
+  {
+   "lane": 1,
+   "beat": 146.0
+  },
+  {
+   "lane": 0,
+   "beat": 147.0
+  },
+  {
+   "lane": 0,
+   "beat": 148.0
+  },
+  {
+   "lane": 1,
+   "beat": 148.5
+  },
+  {
+   "lane": 2,
+   "beat": 149.0
+  },
+  {
+   "lane": 3,
+   "beat": 149.5
+  },
+  {
+   "lane": 0,
+   "beat": 150.0
+  },
+  {
+   "lane": 1,
+   "beat": 150.5
+  },
+  {
+   "lane": 2,
+   "beat": 151.0
+  },
+  {
+   "lane": 3,
+   "beat": 151.5
+  },
+  {
+   "lane": 3,
+   "beat": 152.0
+  },
+  {
+   "lane": 2,
+   "beat": 152.5
+  },
+  {
+   "lane": 1,
+   "beat": 153.0
+  },
+  {
+   "lane": 0,
+   "beat": 153.5
+  },
+  {
+   "lane": 3,
+   "beat": 154.0
+  },
+  {
+   "lane": 2,
+   "beat": 154.5
+  },
+  {
+   "lane": 1,
+   "beat": 155.0
+  },
+  {
+   "lane": 0,
+   "beat": 155.5
+  },
+  {
+   "lane": 0,
+   "beat": 156.0
+  },
+  {
+   "lane": 1,
+   "beat": 156.5
+  },
+  {
+   "lane": 2,
+   "beat": 157.0
+  },
+  {
+   "lane": 3,
+   "beat": 157.5
+  },
+  {
+   "lane": 2,
+   "beat": 158.0
+  },
+  {
+   "lane": 1,
+   "beat": 158.5
+  },
+  {
+   "lane": 0,
+   "beat": 159.0
+  },
+  {
+   "lane": 1,
+   "beat": 159.5
+  },
+  {
+   "lane": 2,
+   "beat": 160.0
+  },
+  {
+   "lane": 3,
+   "beat": 160.5
+  },
+  {
+   "lane": 2,
+   "beat": 161.0
+  },
+  {
+   "lane": 1,
+   "beat": 161.5
+  },
+  {
+   "lane": 0,
+   "beat": 162.0
+  },
+  {
+   "lane": 1,
+   "beat": 162.5
+  },
+  {
+   "lane": 2,
+   "beat": 163.0
+  },
+  {
+   "lane": 3,
+   "beat": 163.5
+  },
+  {
+   "lane": 0,
+   "beat": 164.0
+  },
+  {
+   "lane": 1,
+   "beat": 164.5
+  },
+  {
+   "lane": 2,
+   "beat": 165.0
+  },
+  {
+   "lane": 3,
+   "beat": 165.5
+  },
+  {
+   "lane": 3,
+   "beat": 166.0
+  },
+  {
+   "lane": 2,
+   "beat": 166.5
+  },
+  {
+   "lane": 1,
+   "beat": 167.0
+  },
+  {
+   "lane": 0,
+   "beat": 167.5
+  },
+  {
+   "lane": 0,
+   "beat": 168.0
+  },
+  {
+   "lane": 1,
+   "beat": 168.5
+  },
+  {
+   "lane": 2,
+   "beat": 169.0
+  },
+  {
+   "lane": 3,
+   "beat": 169.5
+  },
+  {
+   "lane": 2,
+   "beat": 170.0
+  },
+  {
+   "lane": 1,
+   "beat": 170.5
+  },
+  {
+   "lane": 0,
+   "beat": 171.0
+  },
+  {
+   "lane": 3,
+   "beat": 171.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 136,
+   "type": "text",
+   "text": "계단: 왼쪽에서 오른쪽으로 차례로\n소리도 같이 올라갑니다",
+   "dur": 9
+  },
+  {
+   "beat": 146,
+   "type": "text",
+   "text": "두 배 빠르게(8분)",
+   "dur": 5
+  },
+  {
+   "beat": 154,
+   "type": "text",
+   "text": "방향이 바뀌는 계단",
+   "dur": 5
+  }
+ ]
+}

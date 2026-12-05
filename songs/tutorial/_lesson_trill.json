@@ -1,0 +1,232 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 3,
+  "color": "#8fd9ff",
+  "lesson": "trill",
+  "lesson_from": 176,
+  "lesson_to": 212
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 180.0
+  },
+  {
+   "lane": 1,
+   "beat": 180.5
+  },
+  {
+   "lane": 0,
+   "beat": 181.0
+  },
+  {
+   "lane": 1,
+   "beat": 181.5
+  },
+  {
+   "lane": 2,
+   "beat": 184.0
+  },
+  {
+   "lane": 3,
+   "beat": 184.5
+  },
+  {
+   "lane": 2,
+   "beat": 185.0
+  },
+  {
+   "lane": 3,
+   "beat": 185.5
+  },
+  {
+   "lane": 1,
+   "beat": 188.0
+  },
+  {
+   "lane": 2,
+   "beat": 188.5
+  },
+  {
+   "lane": 1,
+   "beat": 189.0
+  },
+  {
+   "lane": 2,
+   "beat": 189.5
+  },
+  {
+   "lane": 0,
+   "beat": 192.0
+  },
+  {
+   "lane": 3,
+   "beat": 192.5
+  },
+  {
+   "lane": 0,
+   "beat": 193.0
+  },
+  {
+   "lane": 3,
+   "beat": 193.5
+  },
+  {
+   "lane": 1,
+   "beat": 196.0
+  },
+  {
+   "lane": 2,
+   "beat": 196.5
+  },
+  {
+   "lane": 1,
+   "beat": 197.0
+  },
+  {
+   "lane": 2,
+   "beat": 197.5
+  },
+  {
+   "lane": 1,
+   "beat": 198.0
+  },
+  {
+   "lane": 2,
+   "beat": 198.5
+  },
+  {
+   "lane": 1,
+   "beat": 199.0
+  },
+  {
+   "lane": 2,
+   "beat": 199.5
+  },
+  {
+   "lane": 0,
+   "beat": 200.0
+  },
+  {
+   "lane": 1,
+   "beat": 200.5
+  },
+  {
+   "lane": 0,
+   "beat": 201.0
+  },
+  {
+   "lane": 1,
+   "beat": 201.5
+  },
+  {
+   "lane": 3,
+   "beat": 202.0
+  },
+  {
+   "lane": 2,
+   "beat": 202.5
+  },
+  {
+   "lane": 3,
+   "beat": 203.0
+  },
+  {
+   "lane": 2,
+   "beat": 203.5
+  },
+  {
+   "lane": 1,
+   "beat": 204.0
+  },
+  {
+   "lane": 1,
+   "beat": 205.0
+  },
+  {
+   "lane": 1,
+   "beat": 206.0
+  },
+  {
+   "lane": 1,
+   "beat": 207.0
+  },
+  {
+   "lane": 2,
+   "beat": 208.0
+  },
+  {
+   "lane": 2,
+   "beat": 208.5
+  },
+  {
+   "lane": 2,
+   "beat": 209.0
+  },
+  {
+   "lane": 2,
+   "beat": 209.5
+  },
+  {
+   "lane": 0,
+   "beat": 210.0
+  },
+  {
+   "lane": 3,
+   "beat": 210.0
+  },
+  {
+   "lane": 1,
+   "beat": 211.0
+  },
+  {
+   "lane": 2,
+   "beat": 211.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 176,
+   "type": "text",
+   "text": "트릴: 두 레인을 번갈아",
+   "dur": 8
+  },
+  {
+   "beat": 194,
+   "type": "text",
+   "text": "길게 번갈아",
+   "dur": 5
+  },
+  {
+   "beat": 202,
+   "type": "text",
+   "text": "연타(잭): 같은 레인을 연속으로",
+   "dur": 6
+  }
+ ]
+}

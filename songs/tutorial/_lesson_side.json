@@ -1,0 +1,176 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 3,
+  "color": "#8fd9ff",
+  "lesson": "side",
+  "lesson_from": 216,
+  "lesson_to": 252
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 4,
+   "beat": 220.0
+  },
+  {
+   "lane": 5,
+   "beat": 222.0
+  },
+  {
+   "lane": 4,
+   "beat": 224.0
+  },
+  {
+   "lane": 5,
+   "beat": 226.0
+  },
+  {
+   "lane": 4,
+   "beat": 228.0
+  },
+  {
+   "lane": 2,
+   "beat": 229.0
+  },
+  {
+   "lane": 3,
+   "beat": 230.0
+  },
+  {
+   "lane": 2,
+   "beat": 231.0
+  },
+  {
+   "lane": 5,
+   "beat": 232.0
+  },
+  {
+   "lane": 1,
+   "beat": 233.0
+  },
+  {
+   "lane": 0,
+   "beat": 234.0
+  },
+  {
+   "lane": 1,
+   "beat": 235.0
+  },
+  {
+   "lane": 4,
+   "beat": 236.0,
+   "len": 4.0
+  },
+  {
+   "lane": 2,
+   "beat": 237.0
+  },
+  {
+   "lane": 3,
+   "beat": 238.0
+  },
+  {
+   "lane": 2,
+   "beat": 239.0
+  },
+  {
+   "lane": 5,
+   "beat": 240.0,
+   "len": 4.0
+  },
+  {
+   "lane": 1,
+   "beat": 241.0
+  },
+  {
+   "lane": 0,
+   "beat": 242.0
+  },
+  {
+   "lane": 1,
+   "beat": 243.0
+  },
+  {
+   "lane": 4,
+   "beat": 244.0
+  },
+  {
+   "lane": 5,
+   "beat": 244.0
+  },
+  {
+   "lane": 3,
+   "beat": 246.0
+  },
+  {
+   "lane": 4,
+   "beat": 246.0
+  },
+  {
+   "lane": 0,
+   "beat": 248.0
+  },
+  {
+   "lane": 5,
+   "beat": 248.0
+  },
+  {
+   "lane": 4,
+   "beat": 250.0
+  },
+  {
+   "lane": 5,
+   "beat": 250.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 216,
+   "type": "text",
+   "text": "사이드 레인: 왼쪽 C(또는 왼쪽 Shift) · 오른쪽 M(또는 오른쪽 Shift)",
+   "dur": 10
+  },
+  {
+   "beat": 226,
+   "type": "text",
+   "text": "사이드 + 메인",
+   "dur": 5
+  },
+  {
+   "beat": 234,
+   "type": "text",
+   "text": "사이드 홀드를 누른 채 메인 노트",
+   "dur": 6
+  },
+  {
+   "beat": 242,
+   "type": "text",
+   "text": "양쪽 사이드 같이",
+   "dur": 5
+  }
+ ]
+}

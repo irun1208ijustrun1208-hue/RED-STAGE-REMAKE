@@ -1,0 +1,190 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 1,
+  "color": "#8fd9ff",
+  "lesson": "timing",
+  "lesson_from": 256,
+  "lesson_to": 292
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 1,
+   "beat": 260.0
+  },
+  {
+   "lane": 2,
+   "beat": 261.0
+  },
+  {
+   "lane": 1,
+   "beat": 262.0
+  },
+  {
+   "lane": 2,
+   "beat": 263.0
+  },
+  {
+   "lane": 1,
+   "beat": 264.0
+  },
+  {
+   "lane": 2,
+   "beat": 265.0
+  },
+  {
+   "lane": 1,
+   "beat": 266.0
+  },
+  {
+   "lane": 2,
+   "beat": 267.0
+  },
+  {
+   "lane": 1,
+   "beat": 268.0
+  },
+  {
+   "lane": 2,
+   "beat": 269.0
+  },
+  {
+   "lane": 1,
+   "beat": 270.0
+  },
+  {
+   "lane": 2,
+   "beat": 271.0
+  },
+  {
+   "lane": 1,
+   "beat": 272.0
+  },
+  {
+   "lane": 2,
+   "beat": 273.0
+  },
+  {
+   "lane": 1,
+   "beat": 274.0
+  },
+  {
+   "lane": 2,
+   "beat": 275.0
+  },
+  {
+   "lane": 1,
+   "beat": 276.0
+  },
+  {
+   "lane": 2,
+   "beat": 277.0
+  },
+  {
+   "lane": 1,
+   "beat": 278.0
+  },
+  {
+   "lane": 2,
+   "beat": 279.0
+  },
+  {
+   "lane": 1,
+   "beat": 280.0
+  },
+  {
+   "lane": 2,
+   "beat": 281.0
+  },
+  {
+   "lane": 1,
+   "beat": 282.0
+  },
+  {
+   "lane": 2,
+   "beat": 283.0
+  },
+  {
+   "lane": 1,
+   "beat": 284.0
+  },
+  {
+   "lane": 2,
+   "beat": 285.0
+  },
+  {
+   "lane": 1,
+   "beat": 286.0
+  },
+  {
+   "lane": 2,
+   "beat": 287.0
+  },
+  {
+   "lane": 1,
+   "beat": 288.0
+  },
+  {
+   "lane": 2,
+   "beat": 289.0
+  },
+  {
+   "lane": 1,
+   "beat": 290.0
+  },
+  {
+   "lane": 2,
+   "beat": 291.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 256,
+   "type": "text",
+   "text": "판정: PRIME > SYNC > DRIFT > FADE > BREAK\n판정선 한가운데에 가까울수록 높아요",
+   "dur": 10
+  },
+  {
+   "beat": 268,
+   "type": "text",
+   "text": "EARLY / LATE 가 뜨면 조금 빠르거나 늦은 것",
+   "dur": 6
+  },
+  {
+   "beat": 276,
+   "type": "text",
+   "text": "킥 소리에 정확히 맞춰 보세요",
+   "dur": 6
+  },
+  {
+   "beat": 284,
+   "type": "text",
+   "text": "끝나면 평균 오차로 오프셋을 맞춰 드려요",
+   "dur": 6
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 2,
+  "color": "#8fd9ff",
+  "lesson": "chord",
+  "lesson_from": 96,
+  "lesson_to": 132
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 100.0
+  },
+  {
+   "lane": 3,
+   "beat": 100.0
+  },
+  {
+   "lane": 1,
+   "beat": 102.0
+  },
+  {
+   "lane": 2,
+   "beat": 102.0
+  },
+  {
+   "lane": 0,
+   "beat": 104.0
+  },
+  {
+   "lane": 1,
+   "beat": 104.0
+  },
+  {
+   "lane": 2,
+   "beat": 106.0
+  },
+  {
+   "lane": 3,
+   "beat": 106.0
+  },
+  {
+   "lane": 0,
+   "beat": 108.0
+  },
+  {
+   "lane": 2,
+   "beat": 108.0
+  },
+  {
+   "lane": 1,
+   "beat": 110.0
+  },
+  {
+   "lane": 3,
+   "beat": 110.0
+  },
+  {
+   "lane": 0,
+   "beat": 112.0
+  },
+  {
+   "lane": 3,
+   "beat": 112.0
+  },
+  {
+   "lane": 1,
+   "beat": 114.0
+  },
+  {
+   "lane": 2,
+   "beat": 114.0
+  },
+  {
+   "lane": 0,
+   "beat": 116.0
+  },
+  {
+   "lane": 1,
+   "beat": 117.0
+  },
+  {
+   "lane": 2,
+   "beat": 117.0
+  },
+  {
+   "lane": 3,
+   "beat": 118.0
+  },
+  {
+   "lane": 0,
+   "beat": 119.0
+  },
+  {
+   "lane": 3,
+   "beat": 119.0
+  },
+  {
+   "lane": 1,
+   "beat": 120.0
+  },
+  {
+   "lane": 2,
+   "beat": 121.0
+  },
+  {
+   "lane": 3,
+   "beat": 121.0
+  },
+  {
+   "lane": 0,
+   "beat": 122.0
+  },
+  {
+   "lane": 1,
+   "beat": 123.0
+  },
+  {
+   "lane": 3,
+   "beat": 123.0
+  },
+  {
+   "lane": 0,
+   "beat": 124.0
+  },
+  {
+   "lane": 1,
+   "beat": 124.0
+  },
+  {
+   "lane": 2,
+   "beat": 125.0
+  },
+  {
+   "lane": 3,
+   "beat": 125.0
+  },
+  {
+   "lane": 0,
+   "beat": 126.0
+  },
+  {
+   "lane": 2,
+   "beat": 126.0
+  },
+  {
+   "lane": 1,
+   "beat": 127.0
+  },
+  {
+   "lane": 3,
+   "beat": 127.0
+  },
+  {
+   "lane": 0,
+   "beat": 128.0
+  },
+  {
+   "lane": 3,
+   "beat": 128.0
+  },
+  {
+   "lane": 1,
+   "beat": 129.0
+  },
+  {
+   "lane": 2,
+   "beat": 129.0
+  },
+  {
+   "lane": 0,
+   "beat": 130.0
+  },
+  {
+   "lane": 3,
+   "beat": 130.0
+  },
+  {
+   "lane": 1,
+   "beat": 131.0
+  },
+  {
+   "lane": 2,
+   "beat": 131.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 96,
+   "type": "text",
+   "text": "동시치기: 가로로 나란한 노트는 같이 누르세요",
+   "dur": 9
+  },
+  {
+   "beat": 114,
+   "type": "text",
+   "text": "하나 · 둘 번갈아",
+   "dur": 5
+  },
+  {
+   "beat": 126,
+   "type": "text",
+   "text": "동시치기 연속!",
+   "dur": 4
+  }
+ ]
+}

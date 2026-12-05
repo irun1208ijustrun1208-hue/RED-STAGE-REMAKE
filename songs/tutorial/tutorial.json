@@ -1,624 +1,1151 @@
 {
-  "format": 3,
-  "meta": {
-    "title": "첫 박자",
-    "artist": "RED REMAKE",
-    "charter": "RED REMAKE",
-    "difficulty": "TUTORIAL",
-    "level": 1,
-    "color": "#8fd9ff"
-  },
-  "audio": {
-    "file": "audio.wav",
-    "offset_ms": 0,
-    "preview_ms": 24000
-  },
-  "timing": {
-    "bpm": [
-      {
-        "beat": 0,
-        "bpm": 100
-      }
-    ]
-  },
-  "scroll": [
-    {
-      "beat": 0,
-      "speed": 1
-    }
-  ],
-  "notes": [
-    {
-      "lane": 0,
-      "beat": 12
-    },
-    {
-      "lane": 0,
-      "beat": 13
-    },
-    {
-      "lane": 1,
-      "beat": 14
-    },
-    {
-      "lane": 1,
-      "beat": 15
-    },
-    {
-      "lane": 2,
-      "beat": 16
-    },
-    {
-      "lane": 2,
-      "beat": 17
-    },
-    {
-      "lane": 3,
-      "beat": 18
-    },
-    {
-      "lane": 3,
-      "beat": 19
-    },
-    {
-      "lane": 0,
-      "beat": 22
-    },
-    {
-      "lane": 1,
-      "beat": 23
-    },
-    {
-      "lane": 2,
-      "beat": 24
-    },
-    {
-      "lane": 3,
-      "beat": 25
-    },
-    {
-      "lane": 3,
-      "beat": 26
-    },
-    {
-      "lane": 2,
-      "beat": 27
-    },
-    {
-      "lane": 1,
-      "beat": 28
-    },
-    {
-      "lane": 0,
-      "beat": 29
-    },
-    {
-      "lane": 0,
-      "beat": 34
-    },
-    {
-      "lane": 3,
-      "beat": 34
-    },
-    {
-      "lane": 1,
-      "beat": 36
-    },
-    {
-      "lane": 2,
-      "beat": 36
-    },
-    {
-      "lane": 0,
-      "beat": 38
-    },
-    {
-      "lane": 2,
-      "beat": 38
-    },
-    {
-      "lane": 1,
-      "beat": 40
-    },
-    {
-      "lane": 3,
-      "beat": 40
-    },
-    {
-      "lane": 1,
-      "beat": 46,
-      "len": 2
-    },
-    {
-      "lane": 2,
-      "beat": 49,
-      "len": 2
-    },
-    {
-      "lane": 0,
-      "beat": 52,
-      "len": 3
-    },
-    {
-      "lane": 3,
-      "beat": 52,
-      "len": 3
-    },
-    {
-      "lane": 4,
-      "beat": 60
-    },
-    {
-      "lane": 5,
-      "beat": 62
-    },
-    {
-      "lane": 4,
-      "beat": 64
-    },
-    {
-      "lane": 5,
-      "beat": 65
-    },
-    {
-      "lane": 4,
-      "beat": 68,
-      "len": 3
-    },
-    {
-      "lane": 1,
-      "beat": 68
-    },
-    {
-      "lane": 2,
-      "beat": 69
-    },
-    {
-      "lane": 1,
-      "beat": 70
-    },
-    {
-      "lane": 5,
-      "beat": 72,
-      "len": 3
-    },
-    {
-      "lane": 2,
-      "beat": 72
-    },
-    {
-      "lane": 1,
-      "beat": 73
-    },
-    {
-      "lane": 2,
-      "beat": 74
-    },
-    {
-      "lane": 1,
-      "beat": 80,
-      "surge": true
-    },
-    {
-      "lane": 2,
-      "beat": 81,
-      "surge": true
-    },
-    {
-      "lane": 0,
-      "beat": 82,
-      "surge": true
-    },
-    {
-      "lane": 3,
-      "beat": 83,
-      "surge": true
-    },
-    {
-      "lane": 1,
-      "beat": 84,
-      "surge": true
-    },
-    {
-      "lane": 2,
-      "beat": 85,
-      "surge": true
-    },
-    {
-      "lane": 0,
-      "beat": 90,
-      "shift": 3
-    },
-    {
-      "lane": 3,
-      "beat": 92,
-      "shift": 0
-    },
-    {
-      "lane": 1,
-      "beat": 94,
-      "shift": 2
-    },
-    {
-      "lane": 2,
-      "beat": 95,
-      "shift": 1
-    },
-    {
-      "lane": 0,
-      "beat": 100,
-      "stealth": true
-    },
-    {
-      "lane": 1,
-      "beat": 101,
-      "stealth": true
-    },
-    {
-      "lane": 2,
-      "beat": 102,
-      "stealth": true
-    },
-    {
-      "lane": 3,
-      "beat": 103,
-      "stealth": true
-    },
-    {
-      "lane": 2,
-      "beat": 104,
-      "stealth": true
-    },
-    {
-      "lane": 1,
-      "beat": 105,
-      "stealth": true
-    },
-    {
-      "lane": 1,
-      "beat": 110
-    },
-    {
-      "lane": 2,
-      "beat": 110,
-      "mine": true
-    },
-    {
-      "lane": 2,
-      "beat": 111
-    },
-    {
-      "lane": 1,
-      "beat": 111,
-      "mine": true
-    },
-    {
-      "lane": 0,
-      "beat": 112
-    },
-    {
-      "lane": 3,
-      "beat": 112,
-      "mine": true
-    },
-    {
-      "lane": 3,
-      "beat": 113
-    },
-    {
-      "lane": 0,
-      "beat": 113,
-      "mine": true
-    },
-    {
-      "lane": 1,
-      "beat": 118,
-      "burst": 3
-    },
-    {
-      "lane": 2,
-      "beat": 121,
-      "burst": 4
-    },
-    {
-      "lane": 3,
-      "beat": 128,
-      "phase": true
-    },
-    {
-      "lane": 2,
-      "beat": 129,
-      "phase": true
-    },
-    {
-      "lane": 1,
-      "beat": 130,
-      "phase": true
-    },
-    {
-      "lane": 0,
-      "beat": 131,
-      "phase": true
-    },
-    {
-      "lane": 1,
-      "beat": 132,
-      "phase": true
-    },
-    {
-      "lane": 2,
-      "beat": 133,
-      "phase": true
-    },
-    {
-      "lane": 0,
-      "beat": 140
-    },
-    {
-      "lane": 1,
-      "beat": 141
-    },
-    {
-      "lane": 2,
-      "beat": 142
-    },
-    {
-      "lane": 3,
-      "beat": 143
-    },
-    {
-      "lane": 0,
-      "beat": 144
-    },
-    {
-      "lane": 1,
-      "beat": 145
-    },
-    {
-      "lane": 2,
-      "beat": 146
-    },
-    {
-      "lane": 3,
-      "beat": 147
-    },
-    {
-      "lane": 0,
-      "beat": 148
-    },
-    {
-      "lane": 1,
-      "beat": 149
-    },
-    {
-      "lane": 2,
-      "beat": 150
-    },
-    {
-      "lane": 3,
-      "beat": 151
-    },
-    {
-      "lane": 0,
-      "beat": 152
-    },
-    {
-      "lane": 1,
-      "beat": 153
-    },
-    {
-      "lane": 2,
-      "beat": 154
-    },
-    {
-      "lane": 3,
-      "beat": 155
-    },
-    {
-      "lane": 4,
-      "beat": 148
-    },
-    {
-      "lane": 5,
-      "beat": 150
-    },
-    {
-      "lane": 4,
-      "beat": 152
-    },
-    {
-      "lane": 5,
-      "beat": 154
-    },
-    {
-      "lane": 0,
-      "beat": 164
-    },
-    {
-      "lane": 3,
-      "beat": 164
-    },
-    {
-      "lane": 4,
-      "beat": 166,
-      "len": 2
-    },
-    {
-      "lane": 5,
-      "beat": 166,
-      "len": 2
-    },
-    {
-      "lane": 1,
-      "beat": 168
-    },
-    {
-      "lane": 2,
-      "beat": 168
-    }
-  ],
-  "track": [
-    {
-      "beat": 136,
-      "type": "curve",
-      "value": 0.6,
-      "dur": 4,
-      "ease": "inout"
-    },
-    {
-      "beat": 144,
-      "type": "curve",
-      "value": -0.6,
-      "dur": 4,
-      "ease": "inout"
-    },
-    {
-      "beat": 148,
-      "type": "split",
-      "value": 0.7,
-      "dur": 2,
-      "ease": "inout"
-    },
-    {
-      "beat": 152,
-      "type": "roll",
-      "value": 6,
-      "dur": 4,
-      "ease": "inout"
-    },
-    {
-      "beat": 156,
-      "type": "curve",
-      "value": 0,
-      "dur": 4,
-      "ease": "inout"
-    },
-    {
-      "beat": 156,
-      "type": "split",
-      "value": 0,
-      "dur": 2,
-      "ease": "inout"
-    },
-    {
-      "beat": 156,
-      "type": "roll",
-      "value": 0,
-      "dur": 4,
-      "ease": "inout"
-    }
-  ],
-  "events": [
-    {
-      "beat": 0,
-      "type": "text",
-      "text": "회로 하이웨이에 오신 걸 환영합니다!\n노트가 아래 판정 게이트에 닿을 때 키를 누르세요",
-      "dur": 8
-    },
-    {
-      "beat": 8,
-      "type": "text",
-      "text": "메인 레인 4개: D  F  J  K",
-      "dur": 6
-    },
-    {
-      "beat": 20,
-      "type": "text",
-      "text": "왼쪽부터 오른쪽으로 번갈아",
-      "dur": 4
-    },
-    {
-      "beat": 30,
-      "type": "text",
-      "text": "동시치기: 두 레인을 같이 누르세요",
-      "dur": 6
-    },
-    {
-      "beat": 42,
-      "type": "text",
-      "text": "홀드(긴 노트): 끝날 때까지 누르고 있기",
-      "dur": 6
-    },
-    {
-      "beat": 56,
-      "type": "text",
-      "text": "사이드 레인: 왼쪽 C(또는 왼쪽 Shift)\n오른쪽 M(또는 오른쪽 Shift)",
-      "dur": 7
-    },
-    {
-      "beat": 66,
-      "type": "text",
-      "text": "사이드 홀드 + 메인 노트 같이",
-      "dur": 5
-    },
-    {
-      "beat": 76,
-      "type": "text",
-      "text": "기믹 ① 서지 — 멀리선 느리다가\n판정선 앞에서 갑자기 빨라집니다",
-      "dur": 6
-    },
-    {
-      "beat": 86,
-      "type": "text",
-      "text": "기믹 ② 시프트 — 다른 레인에서 출발해\n진짜 레인으로 미끄러져 들어옵니다",
-      "dur": 6
-    },
-    {
-      "beat": 96,
-      "type": "text",
-      "text": "기믹 ③ 은신 — 판정선 가까이 와서야 보입니다",
-      "dur": 6
-    },
-    {
-      "beat": 106,
-      "type": "text",
-      "text": "지뢰(빨간 X 칩) — 누르면 안 됩니다!\n그냥 지나가게 두세요",
-      "dur": 7
-    },
-    {
-      "beat": 114,
-      "type": "text",
-      "text": "연타 — 노란 바가 지나는 동안 그 키를 마구 연타!\n한 번만 쳐도 통과, 눈금 수만큼 더 치면 보너스",
-      "dur": 6
-    },
-    {
-      "beat": 124,
-      "type": "text",
-      "text": "페이즈 — 박자에 맞춰 깜빡입니다\n보일 때 위치를 기억하세요",
-      "dur": 6
-    },
-    {
-      "beat": 134,
-      "type": "text",
-      "text": "트랙이 휘고, 기울고, 갈라져도\n레인 순서는 그대로입니다",
-      "dur": 8
-    },
-    {
-      "beat": 160,
-      "type": "text",
-      "text": "모든 기본기를 익혔습니다!\n이제 곡 선택에서 마음껏 플레이하세요",
-      "dur": 10
-    },
-    {
-      "beat": 12,
-      "type": "flash",
-      "power": 0.3
-    },
-    {
-      "beat": 60,
-      "type": "flash",
-      "power": 0.4
-    },
-    {
-      "beat": 136,
-      "type": "flash",
-      "power": 0.5
-    },
-    {
-      "beat": 168,
-      "type": "shake",
-      "power": 0.5,
-      "duration": 0.3
-    }
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "TUTORIAL",
+  "level": 3,
+  "color": "#8fd9ff"
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
   ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 20.0
+  },
+  {
+   "lane": 1,
+   "beat": 22.0
+  },
+  {
+   "lane": 2,
+   "beat": 24.0
+  },
+  {
+   "lane": 3,
+   "beat": 26.0
+  },
+  {
+   "lane": 3,
+   "beat": 28.0
+  },
+  {
+   "lane": 2,
+   "beat": 30.0
+  },
+  {
+   "lane": 1,
+   "beat": 32.0
+  },
+  {
+   "lane": 0,
+   "beat": 34.0
+  },
+  {
+   "lane": 0,
+   "beat": 36.0
+  },
+  {
+   "lane": 1,
+   "beat": 37.0
+  },
+  {
+   "lane": 2,
+   "beat": 38.0
+  },
+  {
+   "lane": 3,
+   "beat": 39.0
+  },
+  {
+   "lane": 2,
+   "beat": 40.0
+  },
+  {
+   "lane": 1,
+   "beat": 41.0
+  },
+  {
+   "lane": 0,
+   "beat": 42.0
+  },
+  {
+   "lane": 1,
+   "beat": 43.0
+  },
+  {
+   "lane": 3,
+   "beat": 44.0
+  },
+  {
+   "lane": 2,
+   "beat": 45.0
+  },
+  {
+   "lane": 1,
+   "beat": 46.0
+  },
+  {
+   "lane": 0,
+   "beat": 47.0
+  },
+  {
+   "lane": 1,
+   "beat": 48.0
+  },
+  {
+   "lane": 2,
+   "beat": 49.0
+  },
+  {
+   "lane": 3,
+   "beat": 50.0
+  },
+  {
+   "lane": 2,
+   "beat": 51.0
+  },
+  {
+   "lane": 0,
+   "beat": 60.0,
+   "len": 2.0
+  },
+  {
+   "lane": 3,
+   "beat": 64.0,
+   "len": 2.0
+  },
+  {
+   "lane": 1,
+   "beat": 68.0,
+   "len": 3.0
+  },
+  {
+   "lane": 2,
+   "beat": 72.0,
+   "len": 3.0
+  },
+  {
+   "lane": 1,
+   "beat": 76.0,
+   "len": 4.0
+  },
+  {
+   "lane": 3,
+   "beat": 77.0
+  },
+  {
+   "lane": 3,
+   "beat": 78.0
+  },
+  {
+   "lane": 3,
+   "beat": 79.0
+  },
+  {
+   "lane": 2,
+   "beat": 82.0,
+   "len": 4.0
+  },
+  {
+   "lane": 0,
+   "beat": 83.0
+  },
+  {
+   "lane": 0,
+   "beat": 84.0
+  },
+  {
+   "lane": 0,
+   "beat": 85.0
+  },
+  {
+   "lane": 0,
+   "beat": 88.0,
+   "len": 3.0
+  },
+  {
+   "lane": 3,
+   "beat": 88.0,
+   "len": 3.0
+  },
+  {
+   "lane": 0,
+   "beat": 100.0
+  },
+  {
+   "lane": 3,
+   "beat": 100.0
+  },
+  {
+   "lane": 1,
+   "beat": 102.0
+  },
+  {
+   "lane": 2,
+   "beat": 102.0
+  },
+  {
+   "lane": 0,
+   "beat": 104.0
+  },
+  {
+   "lane": 1,
+   "beat": 104.0
+  },
+  {
+   "lane": 2,
+   "beat": 106.0
+  },
+  {
+   "lane": 3,
+   "beat": 106.0
+  },
+  {
+   "lane": 0,
+   "beat": 108.0
+  },
+  {
+   "lane": 2,
+   "beat": 108.0
+  },
+  {
+   "lane": 1,
+   "beat": 110.0
+  },
+  {
+   "lane": 3,
+   "beat": 110.0
+  },
+  {
+   "lane": 0,
+   "beat": 112.0
+  },
+  {
+   "lane": 3,
+   "beat": 112.0
+  },
+  {
+   "lane": 1,
+   "beat": 114.0
+  },
+  {
+   "lane": 2,
+   "beat": 114.0
+  },
+  {
+   "lane": 0,
+   "beat": 116.0
+  },
+  {
+   "lane": 1,
+   "beat": 117.0
+  },
+  {
+   "lane": 2,
+   "beat": 117.0
+  },
+  {
+   "lane": 3,
+   "beat": 118.0
+  },
+  {
+   "lane": 0,
+   "beat": 119.0
+  },
+  {
+   "lane": 3,
+   "beat": 119.0
+  },
+  {
+   "lane": 1,
+   "beat": 120.0
+  },
+  {
+   "lane": 2,
+   "beat": 121.0
+  },
+  {
+   "lane": 3,
+   "beat": 121.0
+  },
+  {
+   "lane": 0,
+   "beat": 122.0
+  },
+  {
+   "lane": 1,
+   "beat": 123.0
+  },
+  {
+   "lane": 3,
+   "beat": 123.0
+  },
+  {
+   "lane": 0,
+   "beat": 124.0
+  },
+  {
+   "lane": 1,
+   "beat": 124.0
+  },
+  {
+   "lane": 2,
+   "beat": 125.0
+  },
+  {
+   "lane": 3,
+   "beat": 125.0
+  },
+  {
+   "lane": 0,
+   "beat": 126.0
+  },
+  {
+   "lane": 2,
+   "beat": 126.0
+  },
+  {
+   "lane": 1,
+   "beat": 127.0
+  },
+  {
+   "lane": 3,
+   "beat": 127.0
+  },
+  {
+   "lane": 0,
+   "beat": 128.0
+  },
+  {
+   "lane": 3,
+   "beat": 128.0
+  },
+  {
+   "lane": 1,
+   "beat": 129.0
+  },
+  {
+   "lane": 2,
+   "beat": 129.0
+  },
+  {
+   "lane": 0,
+   "beat": 130.0
+  },
+  {
+   "lane": 3,
+   "beat": 130.0
+  },
+  {
+   "lane": 1,
+   "beat": 131.0
+  },
+  {
+   "lane": 2,
+   "beat": 131.0
+  },
+  {
+   "lane": 0,
+   "beat": 140.0
+  },
+  {
+   "lane": 1,
+   "beat": 141.0
+  },
+  {
+   "lane": 2,
+   "beat": 142.0
+  },
+  {
+   "lane": 3,
+   "beat": 143.0
+  },
+  {
+   "lane": 3,
+   "beat": 144.0
+  },
+  {
+   "lane": 2,
+   "beat": 145.0
+  },
+  {
+   "lane": 1,
+   "beat": 146.0
+  },
+  {
+   "lane": 0,
+   "beat": 147.0
+  },
+  {
+   "lane": 0,
+   "beat": 148.0
+  },
+  {
+   "lane": 1,
+   "beat": 148.5
+  },
+  {
+   "lane": 2,
+   "beat": 149.0
+  },
+  {
+   "lane": 3,
+   "beat": 149.5
+  },
+  {
+   "lane": 0,
+   "beat": 150.0
+  },
+  {
+   "lane": 1,
+   "beat": 150.5
+  },
+  {
+   "lane": 2,
+   "beat": 151.0
+  },
+  {
+   "lane": 3,
+   "beat": 151.5
+  },
+  {
+   "lane": 3,
+   "beat": 152.0
+  },
+  {
+   "lane": 2,
+   "beat": 152.5
+  },
+  {
+   "lane": 1,
+   "beat": 153.0
+  },
+  {
+   "lane": 0,
+   "beat": 153.5
+  },
+  {
+   "lane": 3,
+   "beat": 154.0
+  },
+  {
+   "lane": 2,
+   "beat": 154.5
+  },
+  {
+   "lane": 1,
+   "beat": 155.0
+  },
+  {
+   "lane": 0,
+   "beat": 155.5
+  },
+  {
+   "lane": 0,
+   "beat": 156.0
+  },
+  {
+   "lane": 1,
+   "beat": 156.5
+  },
+  {
+   "lane": 2,
+   "beat": 157.0
+  },
+  {
+   "lane": 3,
+   "beat": 157.5
+  },
+  {
+   "lane": 2,
+   "beat": 158.0
+  },
+  {
+   "lane": 1,
+   "beat": 158.5
+  },
+  {
+   "lane": 0,
+   "beat": 159.0
+  },
+  {
+   "lane": 1,
+   "beat": 159.5
+  },
+  {
+   "lane": 2,
+   "beat": 160.0
+  },
+  {
+   "lane": 3,
+   "beat": 160.5
+  },
+  {
+   "lane": 2,
+   "beat": 161.0
+  },
+  {
+   "lane": 1,
+   "beat": 161.5
+  },
+  {
+   "lane": 0,
+   "beat": 162.0
+  },
+  {
+   "lane": 1,
+   "beat": 162.5
+  },
+  {
+   "lane": 2,
+   "beat": 163.0
+  },
+  {
+   "lane": 3,
+   "beat": 163.5
+  },
+  {
+   "lane": 0,
+   "beat": 164.0
+  },
+  {
+   "lane": 1,
+   "beat": 164.5
+  },
+  {
+   "lane": 2,
+   "beat": 165.0
+  },
+  {
+   "lane": 3,
+   "beat": 165.5
+  },
+  {
+   "lane": 3,
+   "beat": 166.0
+  },
+  {
+   "lane": 2,
+   "beat": 166.5
+  },
+  {
+   "lane": 1,
+   "beat": 167.0
+  },
+  {
+   "lane": 0,
+   "beat": 167.5
+  },
+  {
+   "lane": 0,
+   "beat": 168.0
+  },
+  {
+   "lane": 1,
+   "beat": 168.5
+  },
+  {
+   "lane": 2,
+   "beat": 169.0
+  },
+  {
+   "lane": 3,
+   "beat": 169.5
+  },
+  {
+   "lane": 2,
+   "beat": 170.0
+  },
+  {
+   "lane": 1,
+   "beat": 170.5
+  },
+  {
+   "lane": 0,
+   "beat": 171.0
+  },
+  {
+   "lane": 3,
+   "beat": 171.0
+  },
+  {
+   "lane": 0,
+   "beat": 180.0
+  },
+  {
+   "lane": 1,
+   "beat": 180.5
+  },
+  {
+   "lane": 0,
+   "beat": 181.0
+  },
+  {
+   "lane": 1,
+   "beat": 181.5
+  },
+  {
+   "lane": 2,
+   "beat": 184.0
+  },
+  {
+   "lane": 3,
+   "beat": 184.5
+  },
+  {
+   "lane": 2,
+   "beat": 185.0
+  },
+  {
+   "lane": 3,
+   "beat": 185.5
+  },
+  {
+   "lane": 1,
+   "beat": 188.0
+  },
+  {
+   "lane": 2,
+   "beat": 188.5
+  },
+  {
+   "lane": 1,
+   "beat": 189.0
+  },
+  {
+   "lane": 2,
+   "beat": 189.5
+  },
+  {
+   "lane": 0,
+   "beat": 192.0
+  },
+  {
+   "lane": 3,
+   "beat": 192.5
+  },
+  {
+   "lane": 0,
+   "beat": 193.0
+  },
+  {
+   "lane": 3,
+   "beat": 193.5
+  },
+  {
+   "lane": 1,
+   "beat": 196.0
+  },
+  {
+   "lane": 2,
+   "beat": 196.5
+  },
+  {
+   "lane": 1,
+   "beat": 197.0
+  },
+  {
+   "lane": 2,
+   "beat": 197.5
+  },
+  {
+   "lane": 1,
+   "beat": 198.0
+  },
+  {
+   "lane": 2,
+   "beat": 198.5
+  },
+  {
+   "lane": 1,
+   "beat": 199.0
+  },
+  {
+   "lane": 2,
+   "beat": 199.5
+  },
+  {
+   "lane": 0,
+   "beat": 200.0
+  },
+  {
+   "lane": 1,
+   "beat": 200.5
+  },
+  {
+   "lane": 0,
+   "beat": 201.0
+  },
+  {
+   "lane": 1,
+   "beat": 201.5
+  },
+  {
+   "lane": 3,
+   "beat": 202.0
+  },
+  {
+   "lane": 2,
+   "beat": 202.5
+  },
+  {
+   "lane": 3,
+   "beat": 203.0
+  },
+  {
+   "lane": 2,
+   "beat": 203.5
+  },
+  {
+   "lane": 1,
+   "beat": 204.0
+  },
+  {
+   "lane": 1,
+   "beat": 205.0
+  },
+  {
+   "lane": 1,
+   "beat": 206.0
+  },
+  {
+   "lane": 1,
+   "beat": 207.0
+  },
+  {
+   "lane": 2,
+   "beat": 208.0
+  },
+  {
+   "lane": 2,
+   "beat": 208.5
+  },
+  {
+   "lane": 2,
+   "beat": 209.0
+  },
+  {
+   "lane": 2,
+   "beat": 209.5
+  },
+  {
+   "lane": 0,
+   "beat": 210.0
+  },
+  {
+   "lane": 3,
+   "beat": 210.0
+  },
+  {
+   "lane": 1,
+   "beat": 211.0
+  },
+  {
+   "lane": 2,
+   "beat": 211.0
+  },
+  {
+   "lane": 4,
+   "beat": 220.0
+  },
+  {
+   "lane": 5,
+   "beat": 222.0
+  },
+  {
+   "lane": 4,
+   "beat": 224.0
+  },
+  {
+   "lane": 5,
+   "beat": 226.0
+  },
+  {
+   "lane": 4,
+   "beat": 228.0
+  },
+  {
+   "lane": 2,
+   "beat": 229.0
+  },
+  {
+   "lane": 3,
+   "beat": 230.0
+  },
+  {
+   "lane": 2,
+   "beat": 231.0
+  },
+  {
+   "lane": 5,
+   "beat": 232.0
+  },
+  {
+   "lane": 1,
+   "beat": 233.0
+  },
+  {
+   "lane": 0,
+   "beat": 234.0
+  },
+  {
+   "lane": 1,
+   "beat": 235.0
+  },
+  {
+   "lane": 4,
+   "beat": 236.0,
+   "len": 4.0
+  },
+  {
+   "lane": 2,
+   "beat": 237.0
+  },
+  {
+   "lane": 3,
+   "beat": 238.0
+  },
+  {
+   "lane": 2,
+   "beat": 239.0
+  },
+  {
+   "lane": 5,
+   "beat": 240.0,
+   "len": 4.0
+  },
+  {
+   "lane": 1,
+   "beat": 241.0
+  },
+  {
+   "lane": 0,
+   "beat": 242.0
+  },
+  {
+   "lane": 1,
+   "beat": 243.0
+  },
+  {
+   "lane": 4,
+   "beat": 244.0
+  },
+  {
+   "lane": 5,
+   "beat": 244.0
+  },
+  {
+   "lane": 3,
+   "beat": 246.0
+  },
+  {
+   "lane": 4,
+   "beat": 246.0
+  },
+  {
+   "lane": 0,
+   "beat": 248.0
+  },
+  {
+   "lane": 5,
+   "beat": 248.0
+  },
+  {
+   "lane": 4,
+   "beat": 250.0
+  },
+  {
+   "lane": 5,
+   "beat": 250.0
+  },
+  {
+   "lane": 1,
+   "beat": 260.0
+  },
+  {
+   "lane": 2,
+   "beat": 261.0
+  },
+  {
+   "lane": 1,
+   "beat": 262.0
+  },
+  {
+   "lane": 2,
+   "beat": 263.0
+  },
+  {
+   "lane": 1,
+   "beat": 264.0
+  },
+  {
+   "lane": 2,
+   "beat": 265.0
+  },
+  {
+   "lane": 1,
+   "beat": 266.0
+  },
+  {
+   "lane": 2,
+   "beat": 267.0
+  },
+  {
+   "lane": 1,
+   "beat": 268.0
+  },
+  {
+   "lane": 2,
+   "beat": 269.0
+  },
+  {
+   "lane": 1,
+   "beat": 270.0
+  },
+  {
+   "lane": 2,
+   "beat": 271.0
+  },
+  {
+   "lane": 1,
+   "beat": 272.0
+  },
+  {
+   "lane": 2,
+   "beat": 273.0
+  },
+  {
+   "lane": 1,
+   "beat": 274.0
+  },
+  {
+   "lane": 2,
+   "beat": 275.0
+  },
+  {
+   "lane": 1,
+   "beat": 276.0
+  },
+  {
+   "lane": 2,
+   "beat": 277.0
+  },
+  {
+   "lane": 1,
+   "beat": 278.0
+  },
+  {
+   "lane": 2,
+   "beat": 279.0
+  },
+  {
+   "lane": 1,
+   "beat": 280.0
+  },
+  {
+   "lane": 2,
+   "beat": 281.0
+  },
+  {
+   "lane": 1,
+   "beat": 282.0
+  },
+  {
+   "lane": 2,
+   "beat": 283.0
+  },
+  {
+   "lane": 1,
+   "beat": 284.0
+  },
+  {
+   "lane": 2,
+   "beat": 285.0
+  },
+  {
+   "lane": 1,
+   "beat": 286.0
+  },
+  {
+   "lane": 2,
+   "beat": 287.0
+  },
+  {
+   "lane": 1,
+   "beat": 288.0
+  },
+  {
+   "lane": 2,
+   "beat": 289.0
+  },
+  {
+   "lane": 1,
+   "beat": 290.0
+  },
+  {
+   "lane": 2,
+   "beat": 291.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 0,
+   "type": "text",
+   "text": "튜토리얼 곡: 레슨 7개를 이어서 칩니다\n하나씩 배우려면 모드 → 튜토리얼",
+   "dur": 12
+  },
+  {
+   "beat": 16,
+   "type": "text",
+   "text": "노트가 아래 판정선에 닿는 순간 그 레인 키를 누르세요\nD  F  J  K",
+   "dur": 10
+  },
+  {
+   "beat": 32,
+   "type": "text",
+   "text": "이제 한 박마다 — 마림바 소리에 맞춰",
+   "dur": 6
+  },
+  {
+   "beat": 56,
+   "type": "text",
+   "text": "홀드(긴 노트): 머리가 닿을 때 누르고\n꼬리가 끝날 때까지 누르고 있기",
+   "dur": 10
+  },
+  {
+   "beat": 74,
+   "type": "text",
+   "text": "한 손은 누른 채로, 다른 손으로 치기",
+   "dur": 6
+  },
+  {
+   "beat": 86,
+   "type": "text",
+   "text": "양손 홀드",
+   "dur": 4
+  },
+  {
+   "beat": 96,
+   "type": "text",
+   "text": "동시치기: 가로로 나란한 노트는 같이 누르세요",
+   "dur": 9
+  },
+  {
+   "beat": 114,
+   "type": "text",
+   "text": "하나 · 둘 번갈아",
+   "dur": 5
+  },
+  {
+   "beat": 126,
+   "type": "text",
+   "text": "동시치기 연속!",
+   "dur": 4
+  },
+  {
+   "beat": 136,
+   "type": "text",
+   "text": "계단: 왼쪽에서 오른쪽으로 차례로\n소리도 같이 올라갑니다",
+   "dur": 9
+  },
+  {
+   "beat": 146,
+   "type": "text",
+   "text": "두 배 빠르게(8분)",
+   "dur": 5
+  },
+  {
+   "beat": 154,
+   "type": "text",
+   "text": "방향이 바뀌는 계단",
+   "dur": 5
+  },
+  {
+   "beat": 176,
+   "type": "text",
+   "text": "트릴: 두 레인을 번갈아",
+   "dur": 8
+  },
+  {
+   "beat": 194,
+   "type": "text",
+   "text": "길게 번갈아",
+   "dur": 5
+  },
+  {
+   "beat": 202,
+   "type": "text",
+   "text": "연타(잭): 같은 레인을 연속으로",
+   "dur": 6
+  },
+  {
+   "beat": 216,
+   "type": "text",
+   "text": "사이드 레인: 왼쪽 C(또는 왼쪽 Shift) · 오른쪽 M(또는 오른쪽 Shift)",
+   "dur": 10
+  },
+  {
+   "beat": 226,
+   "type": "text",
+   "text": "사이드 + 메인",
+   "dur": 5
+  },
+  {
+   "beat": 234,
+   "type": "text",
+   "text": "사이드 홀드를 누른 채 메인 노트",
+   "dur": 6
+  },
+  {
+   "beat": 242,
+   "type": "text",
+   "text": "양쪽 사이드 같이",
+   "dur": 5
+  },
+  {
+   "beat": 256,
+   "type": "text",
+   "text": "판정: PRIME > SYNC > DRIFT > FADE > BREAK\n판정선 한가운데에 가까울수록 높아요",
+   "dur": 10
+  },
+  {
+   "beat": 268,
+   "type": "text",
+   "text": "EARLY / LATE 가 뜨면 조금 빠르거나 늦은 것",
+   "dur": 6
+  },
+  {
+   "beat": 276,
+   "type": "text",
+   "text": "킥 소리에 정확히 맞춰 보세요",
+   "dur": 6
+  },
+  {
+   "beat": 284,
+   "type": "text",
+   "text": "끝나면 평균 오차로 오프셋을 맞춰 드려요",
+   "dur": 6
+  }
+ ]
 }

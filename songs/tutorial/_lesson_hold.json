@@ -1,0 +1,120 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 2,
+  "color": "#8fd9ff",
+  "lesson": "hold",
+  "lesson_from": 56,
+  "lesson_to": 92
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 60.0,
+   "len": 2.0
+  },
+  {
+   "lane": 3,
+   "beat": 64.0,
+   "len": 2.0
+  },
+  {
+   "lane": 1,
+   "beat": 68.0,
+   "len": 3.0
+  },
+  {
+   "lane": 2,
+   "beat": 72.0,
+   "len": 3.0
+  },
+  {
+   "lane": 1,
+   "beat": 76.0,
+   "len": 4.0
+  },
+  {
+   "lane": 3,
+   "beat": 77.0
+  },
+  {
+   "lane": 3,
+   "beat": 78.0
+  },
+  {
+   "lane": 3,
+   "beat": 79.0
+  },
+  {
+   "lane": 2,
+   "beat": 82.0,
+   "len": 4.0
+  },
+  {
+   "lane": 0,
+   "beat": 83.0
+  },
+  {
+   "lane": 0,
+   "beat": 84.0
+  },
+  {
+   "lane": 0,
+   "beat": 85.0
+  },
+  {
+   "lane": 0,
+   "beat": 88.0,
+   "len": 3.0
+  },
+  {
+   "lane": 3,
+   "beat": 88.0,
+   "len": 3.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 56,
+   "type": "text",
+   "text": "홀드(긴 노트): 머리가 닿을 때 누르고\n꼬리가 끝날 때까지 누르고 있기",
+   "dur": 10
+  },
+  {
+   "beat": 74,
+   "type": "text",
+   "text": "한 손은 누른 채로, 다른 손으로 치기",
+   "dur": 6
+  },
+  {
+   "beat": 86,
+   "type": "text",
+   "text": "양손 홀드",
+   "dur": 4
+  }
+ ]
+}

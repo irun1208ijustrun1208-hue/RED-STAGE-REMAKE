@@ -1,0 +1,146 @@
+{
+ "format": 3,
+ "meta": {
+  "title": "첫 박자",
+  "artist": "RED REMAKE",
+  "charter": "RED REMAKE",
+  "difficulty": "LESSON",
+  "level": 1,
+  "color": "#8fd9ff",
+  "lesson": "tap",
+  "lesson_from": 16,
+  "lesson_to": 52
+ },
+ "audio": {
+  "file": "audio.mp3",
+  "offset_ms": 0,
+  "preview_ms": 24000
+ },
+ "timing": {
+  "bpm": [
+   {
+    "beat": 0,
+    "bpm": 100.0
+   }
+  ]
+ },
+ "scroll": [
+  {
+   "beat": 0,
+   "speed": 1
+  }
+ ],
+ "notes": [
+  {
+   "lane": 0,
+   "beat": 20.0
+  },
+  {
+   "lane": 1,
+   "beat": 22.0
+  },
+  {
+   "lane": 2,
+   "beat": 24.0
+  },
+  {
+   "lane": 3,
+   "beat": 26.0
+  },
+  {
+   "lane": 3,
+   "beat": 28.0
+  },
+  {
+   "lane": 2,
+   "beat": 30.0
+  },
+  {
+   "lane": 1,
+   "beat": 32.0
+  },
+  {
+   "lane": 0,
+   "beat": 34.0
+  },
+  {
+   "lane": 0,
+   "beat": 36.0
+  },
+  {
+   "lane": 1,
+   "beat": 37.0
+  },
+  {
+   "lane": 2,
+   "beat": 38.0
+  },
+  {
+   "lane": 3,
+   "beat": 39.0
+  },
+  {
+   "lane": 2,
+   "beat": 40.0
+  },
+  {
+   "lane": 1,
+   "beat": 41.0
+  },
+  {
+   "lane": 0,
+   "beat": 42.0
+  },
+  {
+   "lane": 1,
+   "beat": 43.0
+  },
+  {
+   "lane": 3,
+   "beat": 44.0
+  },
+  {
+   "lane": 2,
+   "beat": 45.0
+  },
+  {
+   "lane": 1,
+   "beat": 46.0
+  },
+  {
+   "lane": 0,
+   "beat": 47.0
+  },
+  {
+   "lane": 1,
+   "beat": 48.0
+  },
+  {
+   "lane": 2,
+   "beat": 49.0
+  },
+  {
+   "lane": 3,
+   "beat": 50.0
+  },
+  {
+   "lane": 2,
+   "beat": 51.0
+  }
+ ],
+ "track": [],
+ "events": [
+  {
+   "beat": 16,
+   "type": "text",
+   "text": "노트가 아래 판정선에 닿는 순간 그 레인 키를 누르세요\nD  F  J  K",
+   "dur": 10
+  },
+  {
+   "beat": 32,
+   "type": "text",
+   "text": "이제 한 박마다 — 마림바 소리에 맞춰",
+   "dur": 6
+  }
+ ]
+}
