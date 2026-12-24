@@ -6,6 +6,13 @@
 **1.0.0 부터 C# 자체 엔진으로 완전히 새로 만들었습니다.**
 DirectX 11 / DirectX 12 / Vulkan 중에서 고를 수 있습니다.
 
+![스킨마다 다른 타이틀 화면](docs/skins_title.jpg)
+
+## 크리스마스 이벤트 (2026-12-20 ~ 2027-01-10)
+
+특별곡 **Merry Swingmas · Snowglobe Parade · BLACKOUT NOEL** 을 아무 난이도로 끝까지 치면 한정 칭호·배너·아이콘과 크리스마스 스킨 세 세트를 받습니다.
+날마다 할 일 셋을 마치면 선물 상자도 하나씩 열 수 있습니다. 타이틀에서 `F4` 를 누르세요(곡은 `F9` 에서 받기).
+
 ## 설치
 
 1. [Releases](../../releases/latest) 에서 `RedRemake-<버전>-win-x64.zip` 을 받습니다.
@@ -31,7 +38,7 @@ DirectX 11 / DirectX 12 / Vulkan 중에서 고를 수 있습니다.
 | `C` / `M` (또는 왼쪽·오른쪽 `Shift`) | 사이드 레인 왼쪽 / 오른쪽 |
 | `Esc` | 일시정지 / 뒤로 |
 | `F1` (타이틀) | 백과(조작·노트·기믹·곡·업적 설명) |
-| `Shift`+`Tab` (타이틀) | UI 스킨 바꾸기 — CIRCUIT / STEAMPUNK |
+| `Shift`+`Tab` (타이틀) | UI 스킨 바꾸기(가진 스킨끼리) |
 | `F4` / `E` (곡 선택) | 연습 모드 / 채보 에디터 |
 | `F3` | 공식 대회 창 |
 | `/` `Tab` `F` `R` (곡 선택) | 검색 / 정렬 / 즐겨찾기 / 랜덤 |
@@ -90,6 +97,14 @@ DirectX 11 / DirectX 12 / Vulkan 중에서 고를 수 있습니다.
 개발자가 여는 공식 대회는 게임 화면 오른쪽 위에 알림으로 뜹니다. 알림을 누르거나 `F3` → 대회 내용·시간 → **참가하기**.
 1:1 토너먼트, 서바이벌(탈락전), 스코어 어택, 기간 도전(기간 안에 리플레이 제출), 팀전(RED/BLUE), 리그(모두 한 번씩 맞붙기)가 있고, 보상(코인·대회 칭호)은 결과가 확정되면 자동으로 받습니다.
 
+## 스킨
+
+스킨마다 타이틀 메뉴·곡 선택·결과·플레이 화면 표시·배경·글꼴·화면 전환·메뉴 음악이 통째로 다릅니다.
+기본 CIRCUIT · STEAMPUNK, 상점(코인) RK-1000 · RED STAGE · COSMOS · **MIDNIGHT NEON** · **ABYSS**, 크리스마스 이벤트 SNOWY NIGHT · SANTA WORKSHOP · CHRISTMAS JAZZ.
+코인은 플레이와 미션으로만 모읍니다(결제 없음).
+
+![스킨마다 다른 플레이 화면](docs/skins_play.jpg)
+
 ## 모드
 
 타이틀 → **MODES**:
@@ -136,3 +151,4 @@ zip 에 같이 들어 있는 `AutoChart.exe` 는 **음원 + MIDI** 로 채보를
 - Chakra Petch (SIL OFL 1.1)
 - Cinzel (SIL OFL 1.1)
 - D2Coding (SIL OFL 1.1)
+- Anton · Audiowide · Gabriela · Lilita One · Limelight · Michroma · Philosopher · Tilt Neon (모두 SIL OFL 1.1)
